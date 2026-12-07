@@ -1,5 +1,6 @@
 name: ping
 on:
+  push:
   workflow_dispatch:
 jobs:
   ping:
